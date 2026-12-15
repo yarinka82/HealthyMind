@@ -16,18 +16,6 @@ npm ci
 npm run dev
 ```
 
-The app opens at http://localhost:5173.
-
-## Scripts
-
-| Command                | What it does                      |
-| ---------------------- | --------------------------------- |
-| `npm run dev`          | development server                |
-| `npm run build`        | type check and build into `dist/` |
-| `npm run lint`         | run ESLint                        |
-| `npm run format`       | format all code with Prettier     |
-| `npm run format:check` | check formatting without changes  |
-
 ## `src/` structure
 
 ```
@@ -60,14 +48,15 @@ Global styles and CSS variables (colors, fonts) go in `src/index.css`.
 
 Hooks are installed automatically on `npm ci` / `npm install`.
 
-- **pre-commit**: ESLint and Prettier on staged files. ESLint errors block the commit; formatting is fixed automatically.
+- **pre-commit**: ESLint and Prettier on staged files. ESLint errors and warnings block the commit; formatting is fixed automatically.
 - **pre-push**: `npm run build`. The push is blocked if there are type errors or the build fails.
 
 If a hook blocks you:
 
-- **Commit blocked**: fix the errors ESLint reported (to check the whole project: `npm run lint`) and commit again.
+- **Commit blocked**: fix the errors and warnings ESLint reported (to check the whole project: `npm run lint`) and commit again.
 - **Push blocked**: run `npm run build`, fix the errors and push again.
 - **Hooks don't run**: run `npm ci` in `frontend/`.
+- **`npm ci` fails with EBADENGINE**: upgrade Node to 22.22.1 or newer.
 
 ## Branches
 
