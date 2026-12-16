@@ -130,7 +130,7 @@
 }
 
 /*
-  Затемнення під вікном (Z1, <dialog>).
+  Затемнення під вікном.
   Оголошено ще й у ::backdrop: старі браузери (до Chrome 122, Firefox 120, Safari 17.4)
   не передають змінні з :root у ::backdrop.
 */
@@ -213,6 +213,68 @@ a {
 }
 .text-logo {
   font: var(--font-logo);
+}
+
+/*
+  Кнопки з UI Kit (Button: Type=Primary/Secondary, State=Default/Pressed/Focus/Disabled).
+  Глобальні класи, не CSS Module: компонент кнопки ставить className="btn btn--primary".
+  Наведення: колір не змінюється, лише cursor: pointer.
+*/
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-8); /* між текстом і іконкою */
+  min-height: var(
+    --button-height
+  ); /* 48 для обох; якщо текст перенесеться, кнопка виросте */
+  padding: var(--space-12) var(--space-24);
+  border: none;
+  border-radius: var(--radius-full);
+  font: var(
+    --font-button
+  ); /* кнопка не успадковує шрифт сторінки, задаємо явно */
+  text-decoration: none; /* для <a class="btn"> */
+  cursor: pointer;
+  /* Прибираємо браузерне підсвічування при дотику на телефоні (напівпрозора заливка в Chrome і Safari):
+     у кнопки своє затемнення при натисканні (.btn:active), браузерне поверх нього зайве.
+     У посилань, карток і рядків браузерне підсвічування лишаємо */
+  -webkit-tap-highlight-color: transparent;
+}
+
+.btn--primary {
+  background-color: var(--color-primary);
+  color: var(--color-text-on-primary);
+}
+
+.btn--secondary {
+  background-color: var(--color-bg-button-secondary);
+  color: var(--color-text-heading);
+  border: var(--border-width) solid var(--color-border-default); /* рамка всередині 48 завдяки min-height і border-box */
+}
+
+/* Натискання: чорний шар 10 % поверх фону, під текстом і іконкою, як у Figma (State=Pressed).
+   Градієнт з одного кольору лягає поверх background-color і не потребує додаткового елемента. */
+.btn:active:not(:disabled) {
+  background-image: linear-gradient(
+    var(--color-pressed-button),
+    var(--color-pressed-button)
+  );
+}
+
+/* Фокус з клавіатури: кільце 2 px біле + 2 px зелене зовні, як у компоненті Figma (State=Focus: дві тіні, spread 2 і 4).
+   У текстовому описі UI Kit написано інакше: «Fokus = grüner Rahmen 2 px». Беремо компонент. */
+.btn:focus-visible {
+  outline: 2px solid transparent; /* видно лише в режимі високого контрасту, де тіні прибрано */
+  box-shadow:
+    0 0 0 2px var(--color-bg-surface),
+    0 0 0 4px var(--color-primary);
+}
+
+/* Неактивна кнопка: 40 % непрозорості, як у Figma (State=Disabled) */
+.btn:disabled {
+  opacity: var(--opacity-disabled);
+  cursor: not-allowed;
 }
 
 /* Затемнення при натисканні - для всіх клікабельних елементів
