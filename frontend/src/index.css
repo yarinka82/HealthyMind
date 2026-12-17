@@ -111,6 +111,9 @@
   --button-height: 48px; /* Primary і Secondary однакові */
   --border-width: 1px;
   --page-padding-x: 24px; /* 390 - 342 = 2 x 24 */
+  /* Ширина контенту сторінки. Брейкпоінти: планшет від 768 px, ноутбук від 1200 px. */
+  --content-max-width: 720px; /* планшет і ноутбук */
+  --content-max-width-wide: 960px; /* ноутбук: головна, R1-R3, вітаміни */
 
   /* ---------- Стан натискання ---------- */
   --color-pressed-button: rgb(
