@@ -26,6 +26,7 @@ src/
 ├── components/     # reusable components (Button, ProgressBar)
 ├── data/           # static data: questions, rules, reference content
 ├── hooks/          # custom React hooks (useSurvey, etc.)
+├── i18n/           # translations: setup (index.ts) and one folder per language
 ├── pages/          # app pages (Home, Survey, Results...)
 ├── types/          # shared TypeScript types
 └── utils/          # helper functions (e.g. calculating the survey result)
@@ -43,6 +44,35 @@ components/
 CSS class names are written in camelCase: `.primaryButton` → `styles.primaryButton`.
 
 Global styles and CSS variables (colors, fonts) go in `src/index.css`.
+
+## Translations
+
+UI text is not written in JSX. It goes in `src/i18n/de/`, one file per section:
+
+| File            | Content                                             |
+| --------------- | --------------------------------------------------- |
+| `common`        | header, menu, footer, buttons, disclaimer, 404 page |
+| `home`          | home page                                           |
+| `questionnaire` | questionnaire                                       |
+| `result`        | result screen                                       |
+| `ratgeber`      | reference pages: titles, intros, labels             |
+| `info`          | About, How it works, FAQ, Impressum, Datenschutz    |
+
+Only UI text goes here. List items from data (lab values, nutrients) come from separate content files.
+
+```tsx
+const { t } = useTranslation("home");
+
+t("startAssessment");
+t("common:actions.back"); // text from another section: always with a prefix
+```
+
+- Keys are in English, camelCase, named by meaning: `startAssessment`, not `startButton`.
+- Group related keys: `actions.back`, `actions.next`.
+- Icons (e.g. the arrow next to "Weiter") go in the component, not in the text.
+- A wrong key is not caught by the build: the key itself shows on the page. Check keys against the JSON.
+
+To add a language: create `src/i18n/<lang>/` with the same files and add it to `resources` and `supportedLngs` in `src/i18n/index.ts`.
 
 ## Git hooks
 
