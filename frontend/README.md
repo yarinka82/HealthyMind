@@ -60,6 +60,8 @@ UI text is not written in JSX. It goes in `src/i18n/de/`, one file per section:
 
 Only UI text goes here. List items from data (lab values, nutrients) come from separate content files.
 
+To add a section: create the JSON file and import it in `src/i18n/<lang>/index.ts`. Otherwise its keys don't load.
+
 ```tsx
 const { t } = useTranslation("home");
 
@@ -72,7 +74,7 @@ t("common:actions.back"); // text from another section: always with a prefix
 - Icons (e.g. the arrow next to "Weiter") go in the component, not in the text.
 - A wrong key is not caught by the build: the key itself shows on the page. Check keys against the JSON.
 
-To add a language: create `src/i18n/<lang>/` with the same files and add it to `resources` and `supportedLngs` in `src/i18n/index.ts`.
+To add a language: create `src/i18n/<lang>/` with the same JSON files and an `index.ts` that exports them, then add the language to `resources` and `supportedLngs` in `src/i18n/index.ts`. Language switching is not set up yet: the app always starts in `lng: "de"`.
 
 ## Git hooks
 
