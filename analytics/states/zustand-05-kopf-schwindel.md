@@ -4,30 +4,26 @@
 |---|---|
 | ID | Z-05 |
 | Stufe | Vorsichtsmodus |
-| Gewichtung | 2 |
 | Autorin | Halyna Yurkova (DA3) |
 | Ärztlich geprüft | nein |
 
 ## Auslösende Antworten
-- Frage 5: Leicht oder Mäßig
-- Frage 9: 1–2 leichte oder Mehrere
+- Frage 22: Oft
+- Frage 25 oder 30 (Teil 2 „Symptome“): Oft
 
 ## Kurzbeschreibung
-Sie haben leichte bis mäßige Beschwerden wie Kopfschmerzen oder Schwindel. Ruhe und ausreichend Trinken können helfen.
+Sie haben Beschwerden wie Kopfschmerzen, Schwindel oder Schmerzen in Muskeln und Gelenken. Ruhe, Bewegungspausen und ausreichend Trinken können helfen.
 
 ## Mögliche Alltagsursachen
-- Zu wenig getrunken
+- Zu wenig getrunken oder Mahlzeiten ausgelassen
 - Lange Bildschirmarbeit
+- Langes Sitzen in derselben Haltung
 - Zu wenig Schlaf
-- Mahlzeiten ausgelassen
 
 ## Was Sie jetzt tun können
 - Trinken Sie jetzt ein großes Glas Wasser.
-- Machen Sie eine Bildschirmpause und gehen Sie an die frische Luft.
+- Machen Sie eine Bildschirmpause, bewegen Sie sich kurz und lockern Sie Nacken und Schultern.
 - Stehen Sie bei Schwindel langsam auf.
-
-## Aktivität heute
-Leicht bis mäßig
 
 ## Was unterstützen kann
 
@@ -45,17 +41,15 @@ Leicht bis mäßig
 - Elektrolyte
 
 ## Wann zum Arzt
-- Die Beschwerden kommen häufig wieder oder werden stärker.
-- Kopfschmerzen oder Schwindel halten mehrere Tage an.
+- Die Beschwerden kommen häufig wieder, werden stärker oder halten mehrere Tage an.
+- Schmerzen in Muskeln oder Gelenken halten an, ohne dass Sie sich belastet haben.
+- Ungewohnte körperliche Beschwerden beunruhigen Sie.
 
-## Wechsel zu „Ärztliche Abklärung“
-- Frage 5: Stark
-- Frage 9: Viele oder starke
-- Plötzlicher, sehr starker Kopfschmerz → 112
-- Schwäche oder Taubheit einer Körperseite, Sprachstörung → 112
+## Wechsel zu „Wir empfehlen, ärztlichen Rat einzuholen“
+Siehe BA-04, Abschnitte 7 und 9
 
 ## Hinweis
-Dies ist eine allgemeine Information. Wenn Sie Vitamine oder Nahrungsergänzungsmittel einnehmen möchten, sprechen Sie mit Ihrer Ärztin oder Ihrem Arzt: Auch ein Zuviel kann schaden.
+Diese Tipps sind allgemeiner Natur und sollen ein gesundes Gleichgewicht unterstützen. Sie sind keine medizinische Empfehlung. Wenn Sie Vitamine oder Nahrungsergänzungsmittel einnehmen möchten, sprechen Sie mit Ihrer Ärztin oder Ihrem Arzt: Auch ein Zuviel kann schaden.
 
 ## Quellen
 - HealthMind – Logik für das Team (PDF), Abschnitte 2, 3, 6

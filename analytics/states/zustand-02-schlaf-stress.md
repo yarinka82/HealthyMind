@@ -4,30 +4,26 @@
 |---|---|
 | ID | Z-02 |
 | Stufe | Vorsichtsmodus |
-| Gewichtung | 2 |
 | Autorin | Halyna Yurkova (DA3) |
 | Ärztlich geprüft | nein |
 
 ## Auslösende Antworten
-- Frage 2: Schlecht oder Kaum geschlafen
-- Frage 8: Hoch oder Sehr hoch
+- Frage 3, 4, 5, 6, 8, 12 oder 16: Oft
+- Frage 29 (Teil 2 „Symptome“): Oft
 
 ## Kurzbeschreibung
-Sie haben schlecht geschlafen oder stehen unter Anspannung. Kleine Pausen und ein ruhiger Abend können helfen.
+Sie schlafen in letzter Zeit schlecht, sind gereizt oder fühlen sich angespannt und erschöpft. Kleine Pausen und ein ruhiger Abend können helfen.
 
 ## Mögliche Alltagsursachen
 - Bildschirm kurz vor dem Schlafen
 - Unregelmäßige Schlafzeiten
 - Koffein am Nachmittag oder Abend
-- Viel Druck und wenig Erholung
+- Viel Druck, wenig Erholung, langes Sitzen in derselben Haltung
 
 ## Was Sie jetzt tun können
-- Planen Sie heute 2–3 kurze Pausen mit ruhigem Atmen ein.
+- Planen Sie heute 2–3 kurze Pausen ein: ruhig atmen, Nacken und Schultern lockern.
 - Trinken Sie ab dem Nachmittag keinen Kaffee mehr.
 - Legen Sie das Handy 30 Minuten vor dem Schlafen weg.
-
-## Aktivität heute
-Leicht bis mäßig
 
 ## Was unterstützen kann
 
@@ -48,12 +44,11 @@ Leicht bis mäßig
 - Sie sind tagsüber so müde, dass Sie sich kaum konzentrieren können.
 - Der Stress belastet Sie dauerhaft.
 
-## Wechsel zu „Ärztliche Abklärung“
-- Frage 2: Kaum geschlafen und Frage 1: Schlecht
-- Frage 9: Viele oder starke
+## Wechsel zu „Wir empfehlen, ärztlichen Rat einzuholen“
+Siehe BA-04, Abschnitte 7 und 9
 
 ## Hinweis
-Dies ist eine allgemeine Information. Wenn Sie Vitamine oder Nahrungsergänzungsmittel einnehmen möchten, sprechen Sie mit Ihrer Ärztin oder Ihrem Arzt: Auch ein Zuviel kann schaden.
+Diese Tipps sind allgemeiner Natur und sollen ein gesundes Gleichgewicht unterstützen. Sie sind keine medizinische Empfehlung. Wenn Sie Vitamine oder Nahrungsergänzungsmittel einnehmen möchten, sprechen Sie mit Ihrer Ärztin oder Ihrem Arzt: Auch ein Zuviel kann schaden.
 
 ## Quellen
 - HealthMind – Logik für das Team (PDF), Abschnitte 2, 3, 6

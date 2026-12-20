@@ -4,13 +4,11 @@
 |---|---|
 | ID | Z-01 |
 | Stufe | Vorsichtsmodus |
-| Gewichtung | 2 |
 | Autorin | Halyna Yurkova (DA3) |
 | Ärztlich geprüft | nein |
 
 ## Auslösende Antworten
-- Frage 1: Leicht müde oder Schwach
-- Frage 4: Oft oder Ständig
+- Frage 10, 11, 13 oder 14: Oft
 
 ## Kurzbeschreibung
 Sie fühlen sich müde oder schwach. Mit etwas Ruhe, Bewegung und ausgewogenem Essen können Sie Ihren Tag leichter gestalten.
@@ -25,9 +23,6 @@ Sie fühlen sich müde oder schwach. Mit etwas Ruhe, Bewegung und ausgewogenem E
 - Machen Sie einen 15-minütigen Spaziergang bei Tageslicht.
 - Trinken Sie ein Glas Wasser und essen Sie eine ausgewogene Mahlzeit.
 - Gehen Sie heute früher schlafen, ohne Handy 30 Minuten vorher.
-
-## Aktivität heute
-Leicht bis mäßig
 
 ## Was unterstützen kann
 
@@ -50,12 +45,11 @@ Leicht bis mäßig
 - Der Alltag ist kaum zu bewältigen.
 - Zusätzlich ungewollter Gewichtsverlust, Fieber oder Nachtschweiß.
 
-## Wechsel zu „Ärztliche Abklärung“
-- Frage 1: Schlecht und Frage 10: Schlecht
-- Frage 4: Ständig und Frage 1: Schlecht
+## Wechsel zu „Wir empfehlen, ärztlichen Rat einzuholen“
+Siehe BA-04, Abschnitte 7 und 9
 
 ## Hinweis
-Dies ist eine allgemeine Information. Wenn Sie Vitamine oder Nahrungsergänzungsmittel einnehmen möchten, sprechen Sie mit Ihrer Ärztin oder Ihrem Arzt: Auch ein Zuviel kann schaden.
+Diese Tipps sind allgemeiner Natur und sollen ein gesundes Gleichgewicht unterstützen. Sie sind keine medizinische Empfehlung. Wenn Sie Vitamine oder Nahrungsergänzungsmittel einnehmen möchten, sprechen Sie mit Ihrer Ärztin oder Ihrem Arzt: Auch ein Zuviel kann schaden.
 
 ## Quellen
 - HealthMind – Logik für das Team (PDF), Abschnitte 2, 3, 6

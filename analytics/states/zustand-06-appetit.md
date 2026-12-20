@@ -4,29 +4,26 @@
 |---|---|
 | ID | Z-06 |
 | Stufe | Vorsichtsmodus |
-| Gewichtung | 1 |
 | Autorin | Halyna Yurkova (DA3) |
 | Ärztlich geprüft | nein |
 
 ## Auslösende Antworten
-- Frage 7: Vermindert, Gesteigert oder Probleme
+- Frage 20: Oft
+- Frage 23 oder 24 (Teil 2 „Symptome“): Oft
 
 ## Kurzbeschreibung
-Ihr Appetit oder Ihre Ernährung ist gerade nicht wie gewohnt. Regelmäßige, einfache Mahlzeiten können helfen.
+Ihr Appetit, Ihre Verdauung oder Ihre Ernährung ist gerade nicht wie gewohnt. Regelmäßige, einfache Mahlzeiten können helfen.
 
 ## Mögliche Alltagsursachen
-- Unregelmäßige Mahlzeiten
+- Unregelmäßige Mahlzeiten oder hastiges Essen
 - Stress
-- Viel Fertigessen oder Süßes
+- Viel Fertigessen, Fettiges oder Süßes
 - Zu wenig getrunken
 
 ## Was Sie jetzt tun können
-- Essen Sie heute zu festen Zeiten, auch kleine Portionen.
+- Essen Sie heute zu festen Zeiten, langsam und in kleinen Portionen.
 - Wählen Sie Gemüse, Obst, Vollkorn und Eiweiß.
 - Trinken Sie über den Tag verteilt Wasser.
-
-## Aktivität heute
-Normale Aktivität
 
 ## Was unterstützen kann
 
@@ -46,14 +43,13 @@ Normale Aktivität
 ## Wann zum Arzt
 - Ungewollter Gewichtsverlust.
 - Appetitlosigkeit länger als 2 Wochen.
-- Beschwerden nach dem Essen kommen immer wieder.
+- Bauchschmerzen, Blähungen oder Übelkeit kommen immer wieder.
 
-## Wechsel zu „Ärztliche Abklärung“
-- Blut im Erbrochenen oder im Stuhl → 112
-- Frage 9: Viele oder starke
+## Wechsel zu „Wir empfehlen, ärztlichen Rat einzuholen“
+Siehe BA-04, Abschnitte 7 und 9
 
 ## Hinweis
-Dies ist eine allgemeine Information. Wenn Sie Vitamine oder Nahrungsergänzungsmittel einnehmen möchten, sprechen Sie mit Ihrer Ärztin oder Ihrem Arzt: Auch ein Zuviel kann schaden.
+Diese Tipps sind allgemeiner Natur und sollen ein gesundes Gleichgewicht unterstützen. Sie sind keine medizinische Empfehlung. Wenn Sie Vitamine oder Nahrungsergänzungsmittel einnehmen möchten, sprechen Sie mit Ihrer Ärztin oder Ihrem Arzt: Auch ein Zuviel kann schaden.
 
 ## Quellen
 - HealthMind – Logik für das Team (PDF), Abschnitte 2, 3, 6

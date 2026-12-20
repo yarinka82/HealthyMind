@@ -4,12 +4,11 @@
 |---|---|
 | ID | Z-03 |
 | Stufe | Vorsichtsmodus |
-| Gewichtung | 3 |
 | Autorin | Halyna Yurkova (DA3) |
 | Ärztlich geprüft | nein |
 
 ## Auslösende Antworten
-- Frage 6: Gedrückt oder Ängstlich
+- Frage 1, 2, 7 oder 9: Oft
 
 ## Kurzbeschreibung
 Ihre Stimmung ist gedrückt oder Sie fühlen sich ängstlich. Sie müssen damit nicht allein bleiben.
@@ -24,9 +23,6 @@ Ihre Stimmung ist gedrückt oder Sie fühlen sich ängstlich. Sie müssen damit 
 - Gehen Sie heute 15–20 Minuten an der frischen Luft spazieren.
 - Sprechen Sie mit einem Menschen, dem Sie vertrauen.
 - Gönnen Sie sich eine kleine Tätigkeit, die Ihnen guttut.
-
-## Aktivität heute
-Leicht bis mäßig
 
 ## Was unterstützen kann
 
@@ -48,19 +44,13 @@ Leicht bis mäßig
 - Die gedrückte Stimmung hält länger als 2 Wochen an.
 - Sie haben an Dingen, die Ihnen sonst Freude machen, kaum noch Interesse.
 - Ängste schränken Ihren Alltag ein.
+- Wenn es Ihnen sehr schlecht geht: Hilfe finden Sie unter [„Info“](#info).
 
-## Wechsel zu „Ärztliche Abklärung“
-- Gedanken, sich das Leben zu nehmen → sofort 112 oder TelefonSeelsorge
-- Frage 1: Schlecht und Frage 10: Schlecht
-
-## Hilfekontakte
-- TelefonSeelsorge: 0800 111 0 111
-- TelefonSeelsorge: 0800 111 0 222
-- TelefonSeelsorge: 116 123
-- Notruf: 112
+## Wechsel zu „Wir empfehlen, ärztlichen Rat einzuholen“
+Siehe BA-04, Abschnitte 7 und 9
 
 ## Hinweis
-Dies ist eine allgemeine Information. Wenn Sie Vitamine oder Nahrungsergänzungsmittel einnehmen möchten, sprechen Sie mit Ihrer Ärztin oder Ihrem Arzt: Auch ein Zuviel kann schaden.
+Diese Tipps sind allgemeiner Natur und sollen ein gesundes Gleichgewicht unterstützen. Sie sind keine medizinische Empfehlung. Wenn Sie Vitamine oder Nahrungsergänzungsmittel einnehmen möchten, sprechen Sie mit Ihrer Ärztin oder Ihrem Arzt: Auch ein Zuviel kann schaden.
 
 ## Quellen
 - HealthMind – Logik für das Team (PDF), Abschnitte 2, 3, 6

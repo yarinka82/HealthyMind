@@ -4,15 +4,14 @@
 |---|---|
 | ID | Z-04 |
 | Stufe | Vorsichtsmodus |
-| Gewichtung | 1 |
 | Autorin | Halyna Yurkova (DA3) |
 | Ärztlich geprüft | nein |
 
 ## Auslösende Antworten
-- Frage 3: Wenig oder Gar nicht, und gleichzeitig Frage 4: Oft oder Ständig
+- Frage 15, 18 oder 21: Oft
 
 ## Kurzbeschreibung
-Sie haben sich in den letzten Tagen wenig bewegt und fühlen sich müde. Schon kleine Bewegung kann Energie geben.
+Sie haben sich in letzter Zeit wenig bewegt und fühlen sich müde. Schon kleine Bewegung kann Energie geben.
 
 ## Mögliche Alltagsursachen
 - Viel Sitzen
@@ -23,9 +22,6 @@ Sie haben sich in den letzten Tagen wenig bewegt und fühlen sich müde. Schon k
 - Stehen Sie jede Stunde kurz auf und bewegen Sie sich 2–3 Minuten.
 - Machen Sie heute einen Spaziergang von 15–20 Minuten.
 - Nehmen Sie, wenn möglich, die Treppe statt des Aufzugs.
-
-## Aktivität heute
-Leicht bis mäßig
 
 ## Was unterstützen kann
 
@@ -44,12 +40,11 @@ Leicht bis mäßig
 - Die Müdigkeit bleibt, obwohl Sie sich mehr bewegen.
 - Schon leichte Bewegung strengt Sie ungewöhnlich stark an.
 
-## Wechsel zu „Ärztliche Abklärung“
-- Atemnot oder Brustschmerzen bei leichter Bewegung → 112
-- Frage 9: Viele oder starke
+## Wechsel zu „Wir empfehlen, ärztlichen Rat einzuholen“
+Siehe BA-04, Abschnitte 7 und 9
 
 ## Hinweis
-Dies ist eine allgemeine Information. Wenn Sie Vitamine oder Nahrungsergänzungsmittel einnehmen möchten, sprechen Sie mit Ihrer Ärztin oder Ihrem Arzt: Auch ein Zuviel kann schaden.
+Diese Tipps sind allgemeiner Natur und sollen ein gesundes Gleichgewicht unterstützen. Sie sind keine medizinische Empfehlung. Wenn Sie Vitamine oder Nahrungsergänzungsmittel einnehmen möchten, sprechen Sie mit Ihrer Ärztin oder Ihrem Arzt: Auch ein Zuviel kann schaden.
 
 ## Quellen
 - HealthMind – Logik für das Team (PDF), Abschnitte 2, 3, 6

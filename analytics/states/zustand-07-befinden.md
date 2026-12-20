@@ -4,16 +4,14 @@
 |---|---|
 | ID | Z-07 |
 | Stufe | Vorsichtsmodus |
-| Gewichtung | 1 |
 | Autorin | Halyna Yurkova (DA3) |
 | Ärztlich geprüft | nein |
 
 ## Auslösende Antworten
-- Frage 10: Befriedigend oder Schlecht
-- Frage 1: Schwach
+- Frage 17 oder 19: Oft
 
 ## Kurzbeschreibung
-Sie fühlen sich heute insgesamt nicht gut. Schonen Sie sich und achten Sie auf sich.
+Sie fühlen sich in letzter Zeit insgesamt nicht gut. Schonen Sie sich und achten Sie auf sich.
 
 ## Mögliche Alltagsursachen
 - Wenig Schlaf
@@ -25,9 +23,6 @@ Sie fühlen sich heute insgesamt nicht gut. Schonen Sie sich und achten Sie auf 
 - Gönnen Sie sich heute mehr Ruhe.
 - Trinken Sie ausreichend und essen Sie leicht und ausgewogen.
 - Beobachten Sie, wie es Ihnen in den nächsten Tagen geht.
-
-## Aktivität heute
-Leicht bis mäßig
 
 ## Was unterstützen kann
 
@@ -48,12 +43,11 @@ Leicht bis mäßig
 - Ihr Befinden bessert sich nach einigen Tagen nicht.
 - Neue Beschwerden kommen hinzu.
 
-## Wechsel zu „Ärztliche Abklärung“
-- Frage 1: Schlecht und Frage 10: Schlecht
-- Frage 9: Viele oder starke
+## Wechsel zu „Wir empfehlen, ärztlichen Rat einzuholen“
+Siehe BA-04, Abschnitte 7 und 9
 
 ## Hinweis
-Dies ist eine allgemeine Information. Wenn Sie Vitamine oder Nahrungsergänzungsmittel einnehmen möchten, sprechen Sie mit Ihrer Ärztin oder Ihrem Arzt: Auch ein Zuviel kann schaden.
+Diese Tipps sind allgemeiner Natur und sollen ein gesundes Gleichgewicht unterstützen. Sie sind keine medizinische Empfehlung. Wenn Sie Vitamine oder Nahrungsergänzungsmittel einnehmen möchten, sprechen Sie mit Ihrer Ärztin oder Ihrem Arzt: Auch ein Zuviel kann schaden.
 
 ## Quellen
 - HealthMind – Logik für das Team (PDF), Abschnitte 2, 3, 6
