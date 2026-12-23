@@ -3,7 +3,7 @@
 | Feld | Wert |
 |---|---|
 | ID | Z-04 |
-| Stufe | Vorsichtsmodus |
+| Stufe | Achtsamer Modus |
 | Autorin | Halyna Yurkova (DA3) |
 | Ärztlich geprüft | nein |
 
