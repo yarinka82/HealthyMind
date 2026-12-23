@@ -48,7 +48,7 @@
 
 ## 3. Alle 7 Zustände für Zweig 1: „Allgemeine Empfehlungen“ (`general` — `T-32`)
 
-> Laut `BA-02` & `BA-04` (Abschn. 7, `Q-32`): Auf diesem Bildschirm sieht die Person zuerst **je 1 kurzen Tipp** aus allen 7 Zuständen (`Z-01…Z-07`). Darunter folgt `B-13` (*„Möchten Sie ausführlichere Tipps zu 1–2 Themen? Wählen Sie die Themen aus.“*) mit den 7 Themennamen; bei Auswahl erscheinen die erweiterten Lebensstil-Tipps.
+> **Verantwortung: Oleksandra (Analystin 1).** Laut `BA-02` & `BA-04` (Abschn. 7, `Q-32`): Auf diesem Bildschirm sieht die Person zuerst **je 1 kurzen Tipp** aus allen 7 Zuständen (`Z-01…Z-07`). Darunter folgt `B-13` (*„Möchten Sie ausführlichere Tipps zu 1–2 Themen? Wählen Sie die Themen aus.“*) mit den 7 Themennamen; bei Auswahl erscheinen die erweiterten Lebensstil-Tipps.
 
 | ID | Themenname (`B-13`) | Kurzer Tipp (immer sichtbar, `05`) | 3 ausführliche Lebensstil-Tipps (bei Auswahl in `B-13`, Figma `05b`) | Quelle (Fachzeitschrift / Leitlinie) |
 |---|---|---|---|---|
