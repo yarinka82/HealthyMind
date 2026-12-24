@@ -23,6 +23,7 @@
     "*.{js,json,css,md,html}": "prettier --write"
   },
   "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
     "i18next": "^27.2.13",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
