@@ -38,7 +38,7 @@ Sie haben Beschwerden wie Kopfschmerzen, Schwindel oder Schmerzen in Muskeln und
 - Kleines Blutbild
 - Ferritin
 - Vitamin B12 und Folsäure
-- Elektrolyte
+- Elektrolyte (Natrium, Kalium)
 
 ## Wann zum Arzt
 - Die Beschwerden kommen häufig wieder, werden stärker oder halten mehrere Tage an.
