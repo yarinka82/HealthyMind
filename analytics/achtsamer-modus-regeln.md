@@ -12,7 +12,7 @@ Nach dem Fragebogen bestimmen die Regeln **eine** von drei Stufen:
 | **Achtsamer Modus** | **Halyna (Analystin 2)** | **1–2 × „Oft“ in einem Block → Tipps zu den Zuständen + Nährstoffe und Lebensmittel** |
 | Wir empfehlen, ärztlichen Rat einzuholen | Anton (Analyst 3) | Schlüsselfragen, Warnzeichen oder 3+ × „Oft“ in einem Block |
 
-Auf dem Bildschirm (Block B-02): „Achtsamer Modus“ (`T-33`) oder „Zeit, etwas mehr auf sich zu achten“ (`T-34`); die Wahl trifft das Team.
+Überschrift auf dem Bildschirm (Block B-02): „Zeit, etwas mehr auf sich zu achten“ (`T-34`, Entwurf, Prüfung durch Übersetzer ausstehend). „Achtsamer Modus“ (`T-33`) ist nur der Arbeitsname im Team.
 
 ## 2. Fragebogen und Antworten
 - Einstiegsfrage „Was passt gerade besser zu Ihnen?“: Antwort 1 oder 2 → Fragebogen; Antwort 3 „Ich werde bereits ärztlich begleitet“ → kein Fragebogen, keine Stufe.
@@ -57,7 +57,7 @@ Reihenfolge der Blöcke (BA-03):
 
 | Block | Inhalt | Quelle |
 |---|---|---|
-| B-02 | Stufe: Icon, Name, ein Satz | `T-33`, `T-34` |
+| B-02 | Stufe: Icon, Überschrift „Zeit, etwas mehr auf sich zu achten“, ein Satz | `T-34` |
 | B-12 | „Auswertung Ihres Zustands“: 2–4 kurze Zeilen aus den Antworten, z. B. „Müdigkeit: oft“ | Antworten |
 | B-04 | Ihr Zustand: bis zu 3 Zustände (Name, Kurzbeschreibung, Ursachen) | `zustand-*.md` |
 | B-05 | Was Sie jetzt tun können: 2–3 Tipps | `zustand-*.md` |
