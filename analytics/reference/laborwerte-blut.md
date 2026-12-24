@@ -21,6 +21,8 @@
 | HbA1c | Langzeitwert des Blutzuckers (ca. 3 Monate) | < 5,7 % | < 39 mmol/mol |
 | Magnesium | Mineralstoff für Muskeln und Nerven | 0,75–1,05 mmol/l | 1,8–2,6 mg/dl |
 | Calcium (gesamt) | Mineralstoff für Knochen und Zähne | 2,2–2,6 mmol/l | 8,8–10,4 mg/dl |
+| Natrium (Na) | Blutsalz, wichtig für den Wasserhaushalt | 135–145 mmol/l | 135–145 mval/l |
+| Kalium (K) | Blutsalz für Nerven, Muskeln und Herz | 3,5–5,5 mmol/l | 3,5–5,5 mval/l |
 | CRP | Entzündungswert | < 5 mg/l | < 0,5 mg/dl |
 
 F = Frauen, M = Männer. Werte für Erwachsene ab 18 Jahren.
@@ -33,5 +35,6 @@ F = Frauen, M = Männer. Werte für Erwachsene ab 18 Jahren.
 ## Quellen
 Orientierungsbereiche nach gängigen Referenzintervallen deutscher Labore für Erwachsene. Sie **unterscheiden sich zwischen Laboren**, daher auf der Website immer „Es gelten die Referenzwerte Ihres Labors“.
 - gesund.bund.de: https://gesund.bund.de *(genauen Artikel ergänzen)*
+- Natrium, Kalium (Elektrolyte, „Blutsalze“): gesund.bund.de, Glossar „Elektrolytentgleisung“: https://gesund.bund.de/glossar/elektrolytentgleisung; Referenzwerte: Öffentliches Gesundheitsportal Österreichs (Expertenprüfung 11/2024): https://www.gesundheit.gv.at/labor/laborwerte/niere-harn/natrium.html, https://www.gesundheit.gv.at/labor/laborwerte/niere-harn/kalium.html (Kalium in vielen deutschen Laboren 3,5–5,1 mmol/l)
 - RKI, FAQ Vitamin D: https://www.rki.de/SharedDocs/FAQs/DE/Vitamin_D/Vitamin_D_FAQ-Liste.html
 - Endgültige Werte: Freigabe durch die Projektärztin / den Projektarzt
