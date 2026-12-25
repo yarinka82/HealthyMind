@@ -1,11 +1,11 @@
-/* колонка заввишки щонайменше з екран / column at least as tall as the screen */
+/* Column at least as tall as the screen */
 .layout {
   display: flex;
   flex-direction: column;
   min-height: 100dvh;
 }
 
-/* забирає вільне місце і притискає футер до низу / takes the free space and pushes the footer down */
+/* Takes the free space and pushes the footer down */
 .main {
   flex-grow: 1;
 }
