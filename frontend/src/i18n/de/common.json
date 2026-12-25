@@ -3,5 +3,25 @@
     "back": "Zurück",
     "next": "Weiter",
     "restart": "Erneut bewerten"
+  },
+  "footer": {
+    "slogan": "Your Wellbeing. Our Care.",
+    "links": {
+      "about": "Über das Projekt",
+      "howItWorks": "So funktioniert’s",
+      "faq": "FAQ",
+      "labValues": "Laborwerte-Ratgeber",
+      "nutrients": "Vitamine & Mineralstoffe",
+      "imprint": "Impressum",
+      "privacy": "Datenschutz"
+    },
+    "info": {
+      "title": "Info: Hilfe und Notruf",
+      "emergency": "Notruf in der EU: bei Lebensgefahr oder wenn sich Ihr Zustand plötzlich stark verschlechtert",
+      "medicalService": "Ärztlicher Bereitschaftsdienst: wenn Sie ärztliche Hilfe brauchen, die Praxis aber geschlossen ist",
+      "telefonSeelsorge": "TelefonSeelsorge (kostenlos, rund um die Uhr)",
+      "telefonDoweria": "Telefon Doweria (Russisch und Ukrainisch)"
+    },
+    "copyright": "© 2026 HealthMind. Nur zur Information, ersetzt keine ärztliche Beratung."
   }
 }

@@ -1,0 +1,96 @@
+.footer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+  padding: var(--space-32) var(--space-24);
+  font: var(--font-small);
+  color: var(--color-text-on-primary);
+  background-color: var(--color-primary);
+}
+
+.top,
+.brand {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+}
+
+/* Empty space as tall as the logo, remove when the logo is added */
+.logo {
+  height: 24px;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-8) var(--space-16); /* 8 between rows, 16 between links */
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* On phone and tablet the guides are in the burger menu, in the footer only on laptop */
+.laptopOnly {
+  display: none;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  font: var(--font-caption);
+}
+
+.infoTitle {
+  font: var(--font-body-semibold);
+  color: inherit; /* h2 is dark globally, white is needed here */
+}
+
+/* Added so that the whole number is visible on one line */
+.phone {
+  white-space: nowrap;
+}
+
+.copyright {
+  padding-top: var(--space-16);
+  font: var(--font-caption);
+  color: rgb(255 255 255 / 0.8);
+  border-top: 1px solid rgb(255 255 255 / 0.2);
+}
+
+@media (min-width: 768px) {
+  .footer {
+    padding-inline: var(--space-32);
+  }
+
+  .top {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: var(--space-8);
+  }
+
+  .brand {
+    flex-shrink: 0; /* The links shrink, not the logo */
+    gap: var(--space-8);
+  }
+
+  .links {
+    column-gap: var(--space-24);
+  }
+}
+
+@media (min-width: 1200px) {
+  /* Padding 120, on screens over 1440 the content stays within 1200 */
+  .footer {
+    padding-inline: max(120px, (100% - 1200px) / 2);
+  }
+
+  /* At 1200-1319 the links take 2 rows: 24 separates them from the slogan */
+  .top {
+    gap: var(--space-24);
+  }
+
+  .laptopOnly {
+    display: list-item;
+  }
+}
