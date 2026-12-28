@@ -5,7 +5,6 @@
 | ID | Z-07 |
 | Stufe | Wir empfehlen, ärztlichen Rat einzuholen |
 | Autor | Anton Kulik (Analyst 3) |
-| Ärztlich geprüft | nein |
 
 ## Wann Sie ärztlichen Rat einholen sollten
 Bitte wenden Sie sich an eine Ärztin oder einen Arzt, wenn Sie etwas beunruhigt.
@@ -32,20 +31,14 @@ Wenn allgemeines Unwohlsein Ihre tägliche Aktivität regelmäßig einschränkt,
 - TSH
 
 ## Was Sie jetzt tun können
-- Planen Sie heute Erholung ein und notieren Sie kurz Ihre wichtigsten Beobachtungen für das Arztgespräch.
-
-## Was unterstützen kann
-
-| Nährstoff | EU-Angabe | Lebensmittel (pro 100 g) |
-|---|---|---|
-| Vitamin C | „Vitamin C trägt zur Verringerung von Müdigkeit und Ermüdung bei.“ | Rote Paprika 140 mg; Brokkoli 89 mg; Erdbeeren 59 mg; Orangen 53 mg |
+- Planen Sie heute bewusst Erholung ein und reduzieren Sie anstrengende Verpflichtungen.
+- Trinken Sie über den Tag verteilt ausreichend Wasser oder ungesüßten Tee.
+- Achten Sie heute Abend auf eine ruhige Atmosphäre und ausreichend Schlaf.
 
 ## Hinweis
 Diese Tipps sind allgemeiner Natur und sollen ein gesundes Gleichgewicht unterstützen. Sie sind keine medizinische Empfehlung. Wenn Sie Vitamine oder Nahrungsergänzungsmittel einnehmen möchten, sprechen Sie mit Ihrer Ärztin oder Ihrem Arzt: Auch ein Zuviel kann schaden.
 
 ## Quellen
 - DEGAM S3-Leitlinie „Müdigkeit“ (AWMF-Registernr. 053-002): https://register.awmf.org/de/leitlinien/detail/053-002
-- VO (EU) 432/2012: https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32012R0432
-- USDA FoodData Central: https://fdc.nal.usda.gov/
-- gesund.bund.de, gesundheitsinformation.de
+- NHS – Fever in adults: https://www.nhs.uk/conditions/fever-in-adults/
 

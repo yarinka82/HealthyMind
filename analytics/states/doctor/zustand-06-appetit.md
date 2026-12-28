@@ -5,7 +5,6 @@
 | ID | Z-06 |
 | Stufe | Wir empfehlen, ärztlichen Rat einzuholen |
 | Autor | Anton Kulik (Analyst 3) |
-| Ärztlich geprüft | nein |
 
 ## Wann Sie ärztlichen Rat einholen sollten
 Bitte wenden Sie sich an eine Ärztin oder einen Arzt, wenn Sie etwas beunruhigt.
@@ -32,20 +31,15 @@ Häufige Bauchbeschwerden, Übelkeit oder anhaltende Veränderungen des Appetits
 - Weitere Werte nach ärztlicher Einschätzung
 
 ## Was Sie jetzt tun können
-- Trinken Sie schluckweise Wasser oder milden ungesüßten Tee und wählen Sie heute nur leichte, kleine Mahlzeiten.
-
-## Was unterstützen kann
-
-| Nährstoff | EU-Angabe | Lebensmittel (pro 100 g) |
-|---|---|---|
-| Zink | „Zink trägt zu einem normalen Stoffwechsel von Makronährstoffen bei.“ | Kürbiskerne 7,8 mg; Haferflocken 4,0 mg; Linsen (gekocht) 1,3 mg; Vollkornbrot 1,8 mg |
+- Trinken Sie schluckweise stilles Wasser oder milden ungesüßten Tee.
+- Wählen Sie heute kleine, leicht verdauliche Mahlzeiten und essen Sie in Ruhe.
+- Verzichten Sie heute auf sehr fettige, stark gewürzte oder stark gezuckerte Speisen und Getränke.
 
 ## Hinweis
 Diese Tipps sind allgemeiner Natur und sollen ein gesundes Gleichgewicht unterstützen. Sie sind keine medizinische Empfehlung. Wenn Sie Vitamine oder Nahrungsergänzungsmittel einnehmen möchten, sprechen Sie mit Ihrer Ärztin oder Ihrem Arzt: Auch ein Zuviel kann schaden.
 
 ## Quellen
 - DGE – Gut essen und trinken: https://www.dge.de/gesunde-ernaehrung/gut-essen-und-trinken/
-- VO (EU) 432/2012: https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32012R0432
-- USDA FoodData Central: https://fdc.nal.usda.gov/
-- gesund.bund.de, gesundheitsinformation.de
+- gesund.bund.de – Magengeschwür & Magenbeschwerden: https://gesund.bund.de/magengeschwuer
+- NHS – Stomach ache: https://www.nhs.uk/conditions/stomach-ache/
 

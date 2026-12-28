@@ -5,7 +5,6 @@
 | ID | CL-03 |
 | Anzeigeort | „Ich werde bereits ärztlich begleitet“ & „Allgemeine Empfehlungen“ |
 | Autor | Anton Kulik (Analyst 3) |
-| Ärztlich geprüft | nein |
 
 ## Kurzbeschreibung
 Kleine Bewegungen im Alltag, die Energie und Wohlbefinden unterstützen können.

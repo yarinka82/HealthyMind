@@ -5,7 +5,6 @@
 | ID | Z-03 |
 | Stufe | Wir empfehlen, ärztlichen Rat einzuholen |
 | Autor | Anton Kulik (Analyst 3) |
-| Ärztlich geprüft | nein |
 
 ## Wann Sie ärztlichen Rat einholen sollten
 Bitte wenden Sie sich an eine Ärztin oder einen Arzt, wenn Sie etwas beunruhigt.
@@ -15,7 +14,7 @@ Bitte wenden Sie sich an eine Ärztin oder einen Arzt, wenn Sie etwas beunruhigt
 
 ## Auslösende Antworten
 - Zustand Z-03: Frage 1, 2, 7 oder 9: Oft
-- Stufe „Wir empfehlen, ärztlichen Rat einzuholen“: „Oft“ auf Frage 9 oder 3 oder mehr „Oft“ im Block „Emotionaler Zustand“ (siehe BA-04, Abschnitte 7 und 9)
+- Stufe „Wir empfehlen, ärztlichen Rat einzuholen“: „Oft“ auf Frage 9, **oder „Oft“ gleichzeitig auf Frage 2 und Frage 7** (`allOftenOn: [[2, 7]]`, gemäß ÄZQ 2023 — ohne dem Nutzer eine Diagnose zu nennen), oder 3 oder mehr „Oft“ im Block „Emotionaler Zustand“ (siehe BA-04, Abschnitte 7, 9 und 12)
 
 ## Kurzbeschreibung
 Gedrückte Stimmung oder häufige innere Unruhe können den Alltag stark erschweren. Ein Gespräch in der Arztpraxis hilft dabei, Unterstützung zu finden und auch körperliche Begleitfaktoren zu prüfen.
@@ -32,21 +31,17 @@ Gedrückte Stimmung oder häufige innere Unruhe können den Alltag stark erschwe
 - TSH
 
 ## Was Sie jetzt tun können
-- Nehmen Sie heute Druck aus Ihrem Tagesplan und sprechen Sie mit einer vertrauten Person.
-
-## Was unterstützen kann
-
-| Nährstoff | EU-Angabe | Lebensmittel (pro 100 g) |
-|---|---|---|
-| Vitamin B12 + Folat (zusammen) | „Vitamin B12 trägt zur normalen psychischen Funktion bei.“ „Folat trägt zur normalen psychischen Funktion bei.“ *(arbeiten im Stoffwechsel eng zusammen)* | B12: Hering 13,7 µg; Makrele 8,7 µg; Emmentaler 3,1 µg. Folat: Spinat 194 µg; Linsen 181 µg; Kichererbsen 172 µg |
+- Nehmen Sie heute Druck aus Ihrem Tagesplan und verschieben Sie nicht dringende Aufgaben.
+- Sprechen Sie mit einer vertrauten Person darüber, wie es Ihnen geht.
+- Gehen Sie, wenn es Ihnen gut tut, für 10–15 Minuten bei Tageslicht ruhig an die frische Luft.
 
 ## Hinweis
 Diese Tipps sind allgemeiner Natur und sollen ein gesundes Gleichgewicht unterstützen. Sie sind keine medizinische Empfehlung. Wenn Sie Vitamine oder Nahrungsergänzungsmittel einnehmen möchten, sprechen Sie mit Ihrer Ärztin oder Ihrem Arzt: Auch ein Zuviel kann schaden.
 
 ## Quellen
+- ÄZQ Patienteninformation Depression (Zwei-Fragen-Test, Juni 2023, PDF): https://register.awmf.org/assets/guideline_bkp/nvl-005ki1-traurig_S3_Unipolare_Depression_2023-06.pdf
+- ÄZQ Patienteninformation Depression (Übersicht): https://www.patienten-information.de/kurzinformationen/depression
 - Singh B et al., *British Journal of Sports Medicine* 2023: https://pubmed.ncbi.nlm.nih.gov/36796860/
 - Goyal M et al., *JAMA Internal Medicine* 2014: https://pubmed.ncbi.nlm.nih.gov/24395196/
-- VO (EU) 432/2012: https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32012R0432
-- USDA FoodData Central: https://fdc.nal.usda.gov/
-- gesund.bund.de, gesundheitsinformation.de
+- gesund.bund.de – Depression: https://gesund.bund.de/depression
 

@@ -5,7 +5,6 @@
 | ID | Z-04 |
 | Stufe | Wir empfehlen, ärztlichen Rat einzuholen |
 | Autor | Anton Kulik (Analyst 3) |
-| Ärztlich geprüft | nein |
 
 ## Wann Sie ärztlichen Rat einholen sollten
 Bitte wenden Sie sich an eine Ärztin oder einen Arzt, wenn Sie etwas beunruhigt.
@@ -32,12 +31,8 @@ Wenn häufig die Kraft für normale Alltagsbewegung fehlt oder die Erholung lang
 
 ## Was Sie jetzt tun können
 - Vermeiden Sie heute intensive körperliche Anstrengungen und gönnen Sie Ihrem Körper Ruhe.
-
-## Was unterstützen kann
-
-| Nährstoff | EU-Angabe | Lebensmittel (pro 100 g) |
-|---|---|---|
-| Magnesium | „Magnesium trägt zu einer normalen Muskelfunktion bei.“ | Kürbiskerne 592 mg; Leinsamen 392 mg; Mandeln 270 mg; Haferflocken 138 mg |
+- Wechseln Sie längeres Sitzen nur mit sehr sanften, kurzen Bewegungen ab, sofern sich das angenehm anfühlt.
+- Trinken Sie regelmäßig Wasser und achten Sie heute Abend auf ausreichend Schlaf.
 
 ## Hinweis
 Diese Tipps sind allgemeiner Natur und sollen ein gesundes Gleichgewicht unterstützen. Sie sind keine medizinische Empfehlung. Wenn Sie Vitamine oder Nahrungsergänzungsmittel einnehmen möchten, sprechen Sie mit Ihrer Ärztin oder Ihrem Arzt: Auch ein Zuviel kann schaden.
@@ -45,7 +40,4 @@ Diese Tipps sind allgemeiner Natur und sollen ein gesundes Gleichgewicht unterst
 ## Quellen
 - Bull FC et al., *British Journal of Sports Medicine* 2020 (WHO 2020): https://pubmed.ncbi.nlm.nih.gov/33239350/
 - DEGAM S3-Leitlinie „Müdigkeit“ (AWMF-Registernr. 053-002): https://register.awmf.org/de/leitlinien/detail/053-002
-- VO (EU) 432/2012: https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32012R0432
-- USDA FoodData Central: https://fdc.nal.usda.gov/
-- gesund.bund.de
 

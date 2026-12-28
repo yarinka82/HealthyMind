@@ -5,7 +5,6 @@
 | ID | Z-01 |
 | Stufe | Wir empfehlen, ärztlichen Rat einzuholen |
 | Autor | Anton Kulik (Analyst 3) |
-| Ärztlich geprüft | nein |
 
 ## Wann Sie ärztlichen Rat einholen sollten
 Bitte wenden Sie sich an eine Ärztin oder einen Arzt, wenn Sie etwas beunruhigt.
@@ -33,20 +32,14 @@ Sie fühlen sich häufig müde oder körperlich schwach. Da diese Beschwerden in
 - TSH
 
 ## Was Sie jetzt tun können
-- Gönnen Sie sich heute Ruhe, vermeiden Sie intensive Belastungen und trinken Sie ausreichend Wasser.
-
-## Was unterstützen kann
-
-| Nährstoff | EU-Angabe | Lebensmittel (pro 100 g) |
-|---|---|---|
-| Eisen | „Eisen trägt zur Verringerung von Müdigkeit und Ermüdung bei.“ | Kürbiskerne 8,8 mg; Haferflocken 4,3 mg; Linsen (gekocht) 3,3 mg; Spinat 2,7 mg |
+- Gönnen Sie sich heute Ruhe und vermeiden Sie intensive körperliche oder geistige Belastungen.
+- Trinken Sie über den Tag verteilt ausreichend Wasser oder ungesüßten Tee und essen Sie eine leichte, regelmäßige Mahlzeit.
+- Planen Sie für heute Abend eine ruhige Schlafenszeit ohne Bildschirm in der letzten Stunde ein.
 
 ## Hinweis
 Diese Tipps sind allgemeiner Natur und sollen ein gesundes Gleichgewicht unterstützen. Sie sind keine medizinische Empfehlung. Wenn Sie Vitamine oder Nahrungsergänzungsmittel einnehmen möchten, sprechen Sie mit Ihrer Ärztin oder Ihrem Arzt: Auch ein Zuviel kann schaden.
 
 ## Quellen
 - DEGAM S3-Leitlinie „Müdigkeit“ (AWMF-Registernr. 053-002): https://register.awmf.org/de/leitlinien/detail/053-002
-- VO (EU) 432/2012: https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32012R0432
-- USDA FoodData Central: https://fdc.nal.usda.gov/
-- gesund.bund.de, gesundheitsinformation.de
+- gesund.bund.de – Schlafstörungen: https://gesund.bund.de/schlafstoerungen
 

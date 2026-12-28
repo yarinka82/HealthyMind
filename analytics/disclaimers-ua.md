@@ -35,23 +35,24 @@
 
 ---
 
-## 3. Загальний список тривожних ознак (`B-07`, на кожному екрані результату)
+## 3. Загальний список тривожних ознак (`B-07`, на кожному екрані результату та внизу екрана «Мене вже супроводжує лікар»)
 
 - **Заголовок (`T-41`):** Коли звернутися до лікаря
 - **Вступ (`T-47`):** Якщо у вас є щось із цього, зверніться до лікаря.
-- **Важливо:** на екрані результату в цьому блоці **номерів телефонів немає** (`AC-05`, `AC-08`, `AC-13`).
+- **Рядок під списком (`T-64`):** `Телефони допомоги: розділ «Інфо»` *(DE: `Hilfetelefone: Bereich „Info“`)*
+- **Важливо:** на екрані результату та на екрані «Мене вже супроводжує лікар» **прямих номерів телефонів немає** (`AC-05`, `AC-08`, `AC-13`) — лише вказівка на розділ «Інфо».
 
-| ID | Тривожна ознака (UA) | Медичне / офіційне джерело |
+| ID | Тривожна ознака (UA) | Медичне / офіційне джерело (точна сторінка) |
 |---|---|---|
-| **RF-1** | біль у грудях | [gesund.bund.de — Біль у грудях / серцево-судинні ознаки](https://gesund.bund.de/) · [IQWiG gesundheitsinformation.de](https://www.gesundheitsinformation.de/) |
-| **RF-2** | задишка в стані спокою | [gesund.bund.de — Задишка](https://gesund.bund.de/) · [IQWiG gesundheitsinformation.de](https://www.gesundheitsinformation.de/) |
-| **RF-3** | непритомність | [gesund.bund.de — Непритомність](https://gesund.bund.de/) |
+| **RF-1** | біль у грудях | [gesund.bund.de – Herzinfarkt](https://gesund.bund.de/herzinfarkt) |
+| **RF-2** | задишка в стані спокою | [gesund.bund.de – Lungenembolie](https://gesund.bund.de/lungenembolie) · [NHS – Shortness of breath](https://www.nhs.uk/symptoms/shortness-of-breath/) |
+| **RF-3** | непритомність | [NHS – Fainting](https://www.nhs.uk/conditions/fainting/) · [gesund.bund.de – Herzschwäche](https://gesund.bund.de/herzschwaeche) |
 | **RF-4** | раптовий дуже сильний головний біль | Do TP et al., *Neurology* 2019 (критерії SNNOOP10): [PubMed PMID 30587518](https://pubmed.ncbi.nlm.nih.gov/30587518/) |
-| **RF-5** | слабкість або оніміння однієї сторони тіла, порушення мовлення | Do TP et al., *Neurology* 2019: [PubMed PMID 30587518](https://pubmed.ncbi.nlm.nih.gov/30587518/) · [gesund.bund.de — Інсульт](https://gesund.bund.de/) |
-| **RF-6** | кров у блюванні або стільці | [gesund.bund.de](https://gesund.bund.de/) · [gesundheitsinformation.de](https://www.gesundheitsinformation.de/) |
-| **RF-7** | висока температура довше 3 днів | [gesundheitsinformation.de — Лихоманка](https://www.gesundheitsinformation.de/) |
-| **RF-8** | думки про самогубство | [gesund.bund.de — Депресія та кризова допомога](https://gesund.bund.de/) |
-| **RF-9** | раптовий сильний біль у животі | [gesund.bund.de — Біль у животі](https://gesund.bund.de/) |
+| **RF-5** | слабкість або оніміння однієї сторони тіла, порушення мовлення | [gesund.bund.de – Schlaganfall](https://gesund.bund.de/schlaganfall) · [gesundheitsinformation.de – Schlaganfall](https://www.gesundheitsinformation.de/schlaganfall.html) |
+| **RF-6** | кров у блюванні або стільці | [gesund.bund.de – Magengeschwür](https://gesund.bund.de/magengeschwuer) · [NHS – Rectal bleeding](https://www.nhs.uk/symptoms/bleeding-from-the-bottom-rectal-bleeding/) |
+| **RF-7** | висока температура довше 3 днів | [NHS – Fever in adults](https://www.nhs.uk/conditions/fever-in-adults/) |
+| **RF-8** | думки про те, щоб заподіяти собі шкоду | [gesund.bund.de – Depression](https://gesund.bund.de/depression) · [ÄZQ Patienteninformation Depression](https://www.patienten-information.de/kurzinformationen/depression) |
+| **RF-9** | раптовий сильний біль у животі | [gesund.bund.de – Blinddarmentzündung](https://gesund.bund.de/blinddarmentzuendung) · [NHS – Stomach ache](https://www.nhs.uk/conditions/stomach-ache/) |
 
 ---
 

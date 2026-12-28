@@ -35,23 +35,24 @@
 
 ---
 
-## 3. Allgemeiner Warnzeichen-Block (`B-07`, auf jeder Ergebnisseite)
+## 3. Allgemeiner Warnzeichen-Block (`B-07`, auf jeder Ergebnisseite und am Ende von „Ich werde bereits ärztlich begleitet“)
 
 - **Überschrift (`T-41`):** Wann Sie ärztlichen Rat einholen sollten
 - **Einleitung (`T-47`):** Wenn eines davon auf Sie zutrifft, wenden Sie sich bitte an eine Ärztin oder einen Arzt.
-- **Wichtig:** Auf der Ergebnisseite stehen in diesem Block **keine Telefonnummern** (`AC-05`, `AC-08`, `AC-13`).
+- **Hinweiszeile direkt unter der Liste (`T-64`):** `Hilfetelefone: Bereich „Info“`
+- **Wichtig:** Auf der Ergebnisseite und auf dem Bildschirm „Ich werde bereits ärztlich begleitet“ stehen **keine direkten Telefonnummern** (`AC-05`, `AC-08`, `AC-13`) — nur der Verweis `Hilfetelefone: Bereich „Info“`.
 
-| ID | Warnzeichen (DE) | Medizinische / offizielle Quelle |
+| ID | Warnzeichen (DE) | Medizinische / offizielle Quelle (direkte Seite) |
 |---|---|---|
-| **RF-1** | Schmerzen in der Brust | [gesund.bund.de — Brustschmerzen / Herz-Kreislauf](https://gesund.bund.de/) · [IQWiG gesundheitsinformation.de](https://www.gesundheitsinformation.de/) |
-| **RF-2** | Atemnot in Ruhe | [gesund.bund.de — Atemnot](https://gesund.bund.de/) · [IQWiG gesundheitsinformation.de](https://www.gesundheitsinformation.de/) |
-| **RF-3** | Ohnmacht | [gesund.bund.de — Synkope / Ohnmacht](https://gesund.bund.de/) |
+| **RF-1** | Schmerzen in der Brust | [gesund.bund.de – Herzinfarkt](https://gesund.bund.de/herzinfarkt) |
+| **RF-2** | Atemnot in Ruhe | [gesund.bund.de – Lungenembolie](https://gesund.bund.de/lungenembolie) · [NHS – Shortness of breath](https://www.nhs.uk/symptoms/shortness-of-breath/) |
+| **RF-3** | Ohnmacht | [NHS – Fainting](https://www.nhs.uk/conditions/fainting/) · [gesund.bund.de – Herzschwäche](https://gesund.bund.de/herzschwaeche) |
 | **RF-4** | plötzliche, sehr starke Kopfschmerzen | Do TP et al., *Neurology* 2019 (SNNOOP10 Red Flags): [PubMed PMID 30587518](https://pubmed.ncbi.nlm.nih.gov/30587518/) |
-| **RF-5** | Schwäche oder Taubheitsgefühl auf einer Körperseite, Sprachstörungen | Do TP et al., *Neurology* 2019: [PubMed PMID 30587518](https://pubmed.ncbi.nlm.nih.gov/30587518/) · [gesund.bund.de — Schlaganfall](https://gesund.bund.de/) |
-| **RF-6** | Blut im Erbrochenen oder im Stuhl | [gesund.bund.de](https://gesund.bund.de/) · [gesundheitsinformation.de](https://www.gesundheitsinformation.de/) |
-| **RF-7** | hohes Fieber länger als 3 Tage | [gesundheitsinformation.de — Fieber](https://www.gesundheitsinformation.de/) |
-| **RF-8** | Suizidgedanken | [gesund.bund.de — Depression & Krisenhilfe](https://gesund.bund.de/) |
-| **RF-9** | plötzliche starke Bauchschmerzen | [gesund.bund.de — Bauchschmerzen](https://gesund.bund.de/) |
+| **RF-5** | Schwäche oder Taubheitsgefühl auf einer Körperseite, Sprachstörungen | [gesund.bund.de – Schlaganfall](https://gesund.bund.de/schlaganfall) · [gesundheitsinformation.de – Schlaganfall](https://www.gesundheitsinformation.de/schlaganfall.html) |
+| **RF-6** | Blut im Erbrochenen oder im Stuhl | [gesund.bund.de – Magengeschwür](https://gesund.bund.de/magengeschwuer) · [NHS – Rectal bleeding](https://www.nhs.uk/symptoms/bleeding-from-the-bottom-rectal-bleeding/) |
+| **RF-7** | hohes Fieber länger als 3 Tage | [NHS – Fever in adults](https://www.nhs.uk/conditions/fever-in-adults/) |
+| **RF-8** | Gedanken, sich selbst etwas anzutun | [gesund.bund.de – Depression](https://gesund.bund.de/depression) · [ÄZQ Patienteninformation Depression](https://www.patienten-information.de/kurzinformationen/depression) |
+| **RF-9** | plötzliche starke Bauchschmerzen | [gesund.bund.de – Blinddarmentzündung](https://gesund.bund.de/blinddarmentzuendung) · [NHS – Stomach ache](https://www.nhs.uk/conditions/stomach-ache/) |
 
 ---
 

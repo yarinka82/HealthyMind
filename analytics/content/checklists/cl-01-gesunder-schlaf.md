@@ -5,7 +5,6 @@
 | ID | CL-01 |
 | Anzeigeort | „Ich werde bereits ärztlich begleitet“ & „Allgemeine Empfehlungen“ |
 | Autor | Anton Kulik (Analyst 3) |
-| Ärztlich geprüft | nein |
 
 ## Kurzbeschreibung
 Kleine Gewohnheiten, die häufig mit besserem Schlaf in Verbindung gebracht werden.

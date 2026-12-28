@@ -5,7 +5,6 @@
 | ID | CL-02 |
 | Anzeigeort | „Ich werde bereits ärztlich begleitet“ & „Allgemeine Empfehlungen“ |
 | Autor | Anton Kulik (Analyst 3) |
-| Ärztlich geprüft | nein |
 
 ## Kurzbeschreibung
 Einfache Orientierung für ausgewogene Mahlzeiten ohne strenge Diäten.
