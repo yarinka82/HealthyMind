@@ -1,6 +1,6 @@
 # Regeln: Ergebnisstufe „Achtsamer Modus“
 
-> **Variante A (MVP).** Grundlage: BA-04 „Fragebogen und Ergebnisregeln“, BA-03 „Ergebnisbildschirm“, BA-02 „Zustandsvorlage“, Plattformtexte UA/DE (BA, Stand 21.12.2026).
+> **Variante A (MVP).** Grundlage: BA-04 „Fragebogen und Ergebnisregeln“, BA-03 „Ergebnisbildschirm“, BA-02 „Zustandsvorlage“, Plattformtexte UA/DE (BA, Stand 26.12.2026).
 > Verantwortlich: Halyna Yurkova (Analystin 2). Status: **Entwurf**, ärztliche Prüfung ausstehend.
 
 ## 1. Worum es geht
@@ -10,7 +10,7 @@ Nach dem Fragebogen bestimmen die Regeln **eine** von drei Stufen:
 |---|---|---|
 | Allgemeine Empfehlungen | Oleksandra (Analystin 1) | keine Antwort „Oft“ |
 | **Achtsamer Modus** | **Halyna (Analystin 2)** | **1–2 × „Oft“ in einem Block → Tipps zu den Zuständen + Nährstoffe und Lebensmittel** |
-| Wir empfehlen, ärztlichen Rat einzuholen | Anton (Analyst 3) | Schlüsselfragen, Warnzeichen oder 3+ × „Oft“ in einem Block |
+| Wir empfehlen, ärztlichen Rat einzuholen | Anton (Analyst 3) | Schlüsselfragen, „Oft“ bei Frage 2 und 7 zusammen, Warnzeichen oder 3+ × „Oft“ in einem Block |
 
 Überschrift auf dem Bildschirm (Block B-02): „Zeit, etwas mehr auf sich zu achten“ (`T-34`, Entwurf, Prüfung durch Übersetzer ausstehend). „Achtsamer Modus“ (`T-33`) ist nur der Arbeitsname im Team.
 
@@ -26,7 +26,7 @@ Gezählt wird **in jedem Block einzeln** (Emotional, Körperlich, Symptome). Es 
 
 | Stufe | Bedingung (eine reicht) |
 |---|---|
-| Wir empfehlen, ärztlichen Rat einzuholen | „Oft“ bei Frage 9, 19 oder 30 **oder** „Selten“ / „Oft“ bei Frage 26, 27 oder 28 **oder** 3+ × „Oft“ in einem Block |
+| Wir empfehlen, ärztlichen Rat einzuholen | „Oft“ bei Frage 9, 19 oder 30 **oder** „Oft“ bei Frage 2 und 7 zusammen **oder** „Selten“ / „Oft“ bei Frage 26, 27 oder 28 **oder** 3+ × „Oft“ in einem Block |
 | **Achtsamer Modus** | keine Bedingung für die Arzt-Stufe **und** 1–2 × „Oft“ in mindestens einem Block |
 | Allgemeine Empfehlungen | keine Antwort „Oft“ und keine Warnzeichen |
 
@@ -36,6 +36,8 @@ Gezählt wird **in jedem Block einzeln** (Emotional, Körperlich, Symptome). Es 
 - Frage 20 „Oft“ → Etappe 2 → **Achtsamer Modus**, Zustand Z-06.
 - Emotionaler Block 1 × „Oft“, körperlicher Block 3 × „Oft“ → Wir empfehlen, ärztlichen Rat einzuholen.
 - Frage 27 „Selten“ → Wir empfehlen, ärztlichen Rat einzuholen.
+- Frage 2 und 7 „Oft“ → keine Etappe 2, Wir empfehlen, ärztlichen Rat einzuholen, Zustand Z-03.
+- Nur Frage 2 „Oft“, in Etappe 2 alles „Nie“ → **Achtsamer Modus**, Zustand Z-03.
 
 ## 4. Zustände im Achtsamen Modus
 Jede Antwort „Oft“ aktiviert den Zustand ihrer Frage. Angezeigt werden **höchstens 3 Zustände**: zuerst die mit den meisten „Oft“, bei Gleichstand nach Nummer. Keine Gewichtung.
@@ -50,7 +52,7 @@ Jede Antwort „Oft“ aktiviert den Zustand ihrer Frage. Angezeigt werden **hö
 | Z-06 | Appetit und Ernährung | 20 | 23, 24 | `zustand-06-appetit.md` |
 | Z-07 | Allgemein schlechtes Befinden | 17, 19 | – | `zustand-07-befinden.md` |
 
-Fragen 26, 27, 28 aktivieren keinen Zustand, sie ändern nur die Stufe. „Oft“ bei Frage 9, 19 oder 30 aktiviert den Zustand, die Stufe ist dann „Wir empfehlen, ärztlichen Rat einzuholen“.
+Fragen 26, 27, 28 aktivieren keinen Zustand, sie ändern nur die Stufe. „Oft“ bei Frage 9, 19 oder 30 sowie „Oft“ bei Frage 2 und 7 zusammen aktivieren den Zustand, die Stufe ist dann „Wir empfehlen, ärztlichen Rat einzuholen“.
 
 ## 5. Ergebnisbildschirm im Achtsamen Modus
 Reihenfolge der Blöcke (BA-03):
@@ -63,10 +65,10 @@ Reihenfolge der Blöcke (BA-03):
 | B-05 | Was Sie jetzt tun können: 2–3 Tipps | `zustand-*.md` |
 | B-06 | Was Sie unterstützen kann: Nährstoffe mit Lebensmitteln | `zustand-*.md`, `vitamine-mineralstoffe.md` |
 | B-14 | Gut zu wissen: 1–2 Fakten mit Quelle | `gut-zu-wissen-achtsamer-modus.md` |
-| B-07 | Wann Sie ärztlichen Rat einholen sollten | `zustand-*.md` |
+| B-07 | Wann Sie ärztlichen Rat einholen sollten: Zeichen aus den Zuständen + vollständige Liste der Warnzeichen (immer geöffnet), darunter Zeile „Hilfetelefone: Bereich „Info““ | `zustand-*.md`, `T-47`, `T-64` |
 | B-08 | Was Sie mit Ihrer Ärztin oder Ihrem Arzt besprechen können: Laborwerte + Link zum Ratgeber | `zustand-*.md` |
 | B-10 | Hinweis (Disclaimer) | `zustand-*.md` |
-| B-11 | Button „Erneut bewerten“, Links zu den Ratgebern | – |
+| B-11 | Button „Erneut starten“, Links zu den Ratgebern | `T-46` |
 
 Keine Telefonnummern auf dem Ergebnisbildschirm (nur im Footer „Info“). Kein Block B-13 (Themenauswahl), kein Aktivitätsniveau.
 
@@ -79,7 +81,7 @@ Keine Telefonnummern auf dem Ergebnisbildschirm (nur im Footer „Info“). Kein
 6. Nährstoff immer mit Lebensmitteln zeigen; Werte pro 100 g aus `vitamine-mineralstoffe.md`.
 
 ## Quellen
-- BA-04 Fragebogen und Ergebnisregeln, Abschnitte 4–9 (Stand 21.12.2026)
-- BA-03 Ergebnisbildschirm (Stand 21.12.2026)
-- BA-02 Zustandsvorlage (Stand 21.12.2026)
+- BA-04 Fragebogen und Ergebnisregeln, Abschnitte 4–9 (Stand 26.12.2026)
+- BA-03 Ergebnisbildschirm (Stand 26.12.2026)
+- BA-02 Zustandsvorlage (Stand 26.12.2026)
 - VO (EU) 432/2012: https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32012R0432
