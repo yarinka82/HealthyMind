@@ -4,7 +4,7 @@
 |---|---|
 | ID | Z-07 |
 | Stufe | Achtsamer Modus |
-| Autorin | Halyna Yurkova (DA3) |
+| Autorin | Halyna Yurkova (Analystin 2) |
 | Ärztlich geprüft | nein |
 
 ## Auslösende Antworten
