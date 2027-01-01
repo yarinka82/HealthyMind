@@ -4,8 +4,7 @@
 |---|---|
 | ID | Z-02 |
 | Stufe | Achtsamer Modus |
-| Autorin | Halyna Yurkova (Analystin 2) |
-| Ärztlich geprüft | nein |
+| Autorin | Halyna Yurkova |
 
 ## Auslösende Antworten
 - Frage 3, 4, 5, 6, 8, 12 oder 16: Oft
@@ -29,10 +28,10 @@ Sie schlafen in letzter Zeit schlecht, sind gereizt oder fühlen sich angespannt
 
 | Nährstoff | EU-Angabe | Lebensmittel (pro 100 g) |
 |---|---|---|
-| Magnesium | „Magnesium trägt zu einer normalen psychischen Funktion bei.“ | Kürbiskerne 592 mg; Leinsamen 392 mg; Mandeln 270 mg; Haferflocken 138 mg; Spinat 79 mg |
-| Vitamin D | „Vitamin D trägt zu einer normalen Funktion des Immunsystems bei.“ | Makrele 16,1 µg; Lachs 11 µg; Hering 4,2 µg; Hühnerei 2 µg |
-| Vitamin B6 | „Vitamin B6 trägt zu einer normalen psychischen Funktion bei.“ | Sonnenblumenkerne 1,34 mg; Hähnchenbrust 0,81 mg; Lachs 0,64 mg; Bananen 0,37 mg; Kichererbsen 0,14 mg |
-| Vitamin B12 + Folat (zusammen) | „Vitamin B12 trägt zu einer normalen psychischen Funktion bei.“ „Folat trägt zu einer normalen psychischen Funktion bei.“ | B12: Hering 13,7 µg; Makrele 8,7 µg; Emmentaler 3,1 µg; Rinderhack 2,2 µg. Folat: Spinat 194 µg; Linsen 181 µg; Kichererbsen 172 µg; Brokkoli 63 µg |
+| Magnesium | „Magnesium trägt zur normalen psychischen Funktion bei.“ | Leinsamen 323 mg; Kürbiskerne 285 mg; Mandeln 218 mg; Haferflocken 121 mg; Spinat 68 mg |
+| Vitamin D | „Vitamin D trägt zu einer normalen Funktion des Immunsystems bei.“ | Hering 16 µg; Makrele 8 µg; Lachs 3,8 µg; Hühnerei 1,8 µg |
+| Vitamin B6 | „Vitamin B6 trägt zur normalen psychischen Funktion bei.“ | Sonnenblumenkerne 1,27 mg; Lachs 0,55 mg; Hähnchenbrust 0,39 mg; Kichererbsen 0,31 mg; Bananen 0,26 mg |
+| Vitamin B12 + Folat (zusammen) | „Vitamin B12 trägt zur normalen psychischen Funktion bei.“ „Folat trägt zur normalen psychischen Funktion bei.“ | B12: Hering 10 µg; Makrele 8,8 µg; Rinderhack 4,3 µg; Emmentaler 2,2 µg. Folat: Spinat 152 µg; Brokkoli 89 µg; Linsen 60 µg; Kichererbsen 35 µg |
 
 ## Mit der Ärztin / dem Arzt besprechen
 - 25-OH-Vitamin D
@@ -53,5 +52,5 @@ Diese Tipps sind allgemeiner Natur und sollen ein gesundes Gleichgewicht unterst
 ## Quellen
 - HealthMind – Logik für das Team (PDF), Abschnitte 2, 3, 6
 - VO (EU) 432/2012: https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32012R0432
-- USDA FoodData Central: https://fdc.nal.usda.gov/
+- Bundeslebensmittelschlüssel (BLS) 4.0, Max Rubner-Institut, 2025: https://blsdb.de/
 - gesund.bund.de, gesundheitsinformation.de

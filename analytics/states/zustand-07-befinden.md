@@ -4,8 +4,7 @@
 |---|---|
 | ID | Z-07 |
 | Stufe | Achtsamer Modus |
-| Autorin | Halyna Yurkova (Analystin 2) |
-| Ärztlich geprüft | nein |
+| Autorin | Halyna Yurkova |
 
 ## Auslösende Antworten
 - Frage 17 oder 19: Oft
@@ -28,10 +27,10 @@ Sie fühlen sich in letzter Zeit insgesamt nicht gut. Schonen Sie sich und achte
 
 | Nährstoff | EU-Angabe | Lebensmittel (pro 100 g) |
 |---|---|---|
-| Vitamin D | „Vitamin D trägt zu einer normalen Funktion des Immunsystems bei.“ | Makrele 16,1 µg; Lachs 11 µg; Hering 4,2 µg; Hühnerei 2 µg |
-| Eisen | „Eisen trägt zur Verringerung von Müdigkeit und Ermüdung bei.“ | Kürbiskerne 8,8 mg; Rinderleber 4,9 mg; Haferflocken 4,3 mg; Linsen (gekocht) 3,3 mg; Spinat 2,7 mg |
-| Magnesium | „Magnesium trägt zur Verringerung von Müdigkeit und Ermüdung bei.“ | Kürbiskerne 592 mg; Leinsamen 392 mg; Mandeln 270 mg; Haferflocken 138 mg; Spinat 79 mg |
-| Vitamin B12 + Folat (zusammen) | „Vitamin B12 trägt zur Verringerung von Müdigkeit und Ermüdung bei.“ „Folat trägt zur Verringerung von Müdigkeit und Ermüdung bei.“ | B12: Hering 13,7 µg; Makrele 8,7 µg; Emmentaler 3,1 µg; Rinderhack 2,2 µg. Folat: Spinat 194 µg; Linsen 181 µg; Kichererbsen 172 µg; Brokkoli 63 µg |
+| Vitamin D | „Vitamin D trägt zu einer normalen Funktion des Immunsystems bei.“ | Hering 16 µg; Makrele 8 µg; Lachs 3,8 µg; Hühnerei 1,8 µg |
+| Eisen | „Eisen trägt zur Verringerung von Müdigkeit und Ermüdung bei.“ | Rinderleber 6,9 mg; Kürbiskerne 4,9 mg; Haferflocken 4,4 mg; Linsen (gekocht) 2,1 mg; Spinat 2,1 mg |
+| Magnesium | „Magnesium trägt zur Verringerung von Müdigkeit und Ermüdung bei.“ | Leinsamen 323 mg; Kürbiskerne 285 mg; Mandeln 218 mg; Haferflocken 121 mg; Spinat 68 mg |
+| Vitamin B12 + Folat (zusammen) | „Vitamin B12 trägt zur Verringerung von Müdigkeit und Ermüdung bei.“ „Folat trägt zur Verringerung von Müdigkeit und Ermüdung bei.“ | B12: Hering 10 µg; Makrele 8,8 µg; Rinderhack 4,3 µg; Emmentaler 2,2 µg. Folat: Spinat 152 µg; Brokkoli 89 µg; Linsen 60 µg; Kichererbsen 35 µg |
 
 ## Mit der Ärztin / dem Arzt besprechen
 - Kleines Blutbild
@@ -52,5 +51,5 @@ Diese Tipps sind allgemeiner Natur und sollen ein gesundes Gleichgewicht unterst
 ## Quellen
 - HealthMind – Logik für das Team (PDF), Abschnitte 2, 3, 6
 - VO (EU) 432/2012: https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32012R0432
-- USDA FoodData Central: https://fdc.nal.usda.gov/
+- Bundeslebensmittelschlüssel (BLS) 4.0, Max Rubner-Institut, 2025: https://blsdb.de/
 - gesund.bund.de, gesundheitsinformation.de
