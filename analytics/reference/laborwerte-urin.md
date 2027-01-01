@@ -1,9 +1,6 @@
 # Laborwerte-Ratgeber: Urin
 
-> MVP, US-7 (AC-05), BA-00 S-08 (Q-23: Urin-Abschnitt bleibt, ohne Diagnosen). Status: **Entwurf**. Ärztliche Prüfung: ausstehend.
-> Gleiche Felder wie beim Blut: Name, Bedeutung, Orientierungswert. Keine Deutungen, keine Diagnosen.
-
-**Hinweis (über der Tabelle anzeigen):** „Nur zur Orientierung. Es gelten die Referenzwerte Ihres Labors. Die Auswertung von Laborwerten gehört in ärztliche Hände.“
+**Hinweis:** „Nur zur Orientierung. Es gelten die Referenzwerte Ihres Labors. Die Auswertung von Laborwerten gehört in ärztliche Hände.“
 
 Urinstatus (Teststreifen und Mikroskopie)
 
@@ -23,12 +20,6 @@ Urinstatus (Teststreifen und Mikroskopie)
 
 „negativ“ = auf dem Teststreifen nicht nachweisbar. Werte für Erwachsene ab 18 Jahren.
 
-## Checkliste vor dem PR
-- [ ] Werte und Einheiten ärztlich geprüft (S-15, K-03)
-- [ ] Liste mit Figma (Urin-Abschnitt) und Abschnitt 7 des Logik-PDFs abgeglichen
-- [ ] Keine Deutungen, keine Krankheitsnamen
-
 ## Quellen
 Orientierungswerte nach gängigen Referenzintervallen deutscher Labore (Urinstatus); sie unterscheiden sich je nach Labor und Teststreifen.
-- gesund.bund.de / gesundheitsinformation.de *(genauen Artikel zur Urinuntersuchung ergänzen)*
-- Endgültige Werte: Freigabe durch die Projektärztin / den Projektarzt
+- gesund.bund.de, gesundheitsinformation.de

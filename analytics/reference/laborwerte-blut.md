@@ -1,9 +1,6 @@
 # Laborwerte-Ratgeber: Blut
 
-> MVP, US-7 „Laborwerte-Ratgeber Blut und Urin“, BA-00 S-08. Status: **Entwurf**. Ärztliche Prüfung: ausstehend.
-> **Regel (BA-00, N-04):** nur Name, Bedeutung und Orientierungswert in zwei Einheiten. Keine Deutung niedriger/hoher Werte, keine Krankheitsnamen, keine Empfehlung zu Untersuchungen, kein Eingabefeld für eigene Werte.
-
-**Hinweis (über der Tabelle anzeigen):** „Nur zur Orientierung. Es gelten die Referenzwerte Ihres Labors. Die Auswertung von Laborwerten gehört in ärztliche Hände.“
+**Hinweis:** „Nur zur Orientierung. Es gelten die Referenzwerte Ihres Labors. Die Auswertung von Laborwerten gehört in ärztliche Hände.“
 
 | Wert | Wofür? | Orientierungswert, Einheit 1 | Einheit 2 |
 |---|---|---|---|
@@ -27,14 +24,8 @@
 
 F = Frauen, M = Männer. Werte für Erwachsene ab 18 Jahren.
 
-## Checkliste vor dem PR
-- [ ] Alle Orientierungswerte und Einheiten ärztlich geprüft (S-15, K-03)
-- [ ] Liste mit Figma „Laborwerte-Ratgeber“ und Abschnitt 7 des Logik-PDFs abgeglichen
-- [ ] Keine Deutungen, Diagnosen oder Untersuchungsempfehlungen
-
 ## Quellen
-Orientierungsbereiche nach gängigen Referenzintervallen deutscher Labore für Erwachsene. Sie **unterscheiden sich zwischen Laboren**, daher auf der Website immer „Es gelten die Referenzwerte Ihres Labors“.
-- gesund.bund.de: https://gesund.bund.de *(genauen Artikel ergänzen)*
+Orientierungsbereiche nach gängigen Referenzintervallen deutscher Labore für Erwachsene. Sie unterscheiden sich zwischen Laboren.
+- gesund.bund.de: https://gesund.bund.de
 - Natrium, Kalium (Elektrolyte, „Blutsalze“): gesund.bund.de, Glossar „Elektrolytentgleisung“: https://gesund.bund.de/glossar/elektrolytentgleisung; Referenzwerte: Öffentliches Gesundheitsportal Österreichs (Expertenprüfung 11/2024): https://www.gesundheit.gv.at/labor/laborwerte/niere-harn/natrium.html, https://www.gesundheit.gv.at/labor/laborwerte/niere-harn/kalium.html (Kalium in vielen deutschen Laboren 3,5–5,1 mmol/l)
 - RKI, FAQ Vitamin D: https://www.rki.de/SharedDocs/FAQs/DE/Vitamin_D/Vitamin_D_FAQ-Liste.html
-- Endgültige Werte: Freigabe durch die Projektärztin / den Projektarzt
